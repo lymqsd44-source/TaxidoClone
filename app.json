@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Qaramurt Taxi",
+    "slug": "qaramurt-taxi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "54.0.0",
+    "android": {
+      "package": "com.qaramurt.taxi",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    }
+  }
+}
